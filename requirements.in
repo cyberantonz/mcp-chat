@@ -3,6 +3,6 @@ asyncpg==0.31.0
 bcrypt==5.0.0
 fastmcp==3.4.5
 pydantic==2.13.4
-pydantic-settings==2.14.2
+pydantic-settings==2.15.0
 sqlalchemy==2.0.51
 structlog==26.1.0
